@@ -1,0 +1,32 @@
+# calculadora en python
+menu_inicio = "bienvenido \nen esta calculadora podras, Restar, Multiplicar y Dividir \n escoge la operacion a realizar en el siguiente menu \n1)suma \n2)resta \n3)multiplicacion \n4)division"
+print(menu_inicio)
+entrada = int(input())
+a = int(input("ingresa el primer numero: "))
+b = int(input("ingresa el segundo numero: "))
+
+#funciones de la calculadora
+def sumar (numero_1, numero_2):
+    resultado = numero_1 +numero_2
+    return resultado
+def restar (numero_1, numero_2):
+    resultado = numero_1 - numero_2
+    return resultado
+def multiplicar (numero_1, numero_2):
+    resultado = numero_1 * numero_2
+    return resultado
+def dividir (numero_1, numero_2):
+    resultado = numero_1 / numero_2
+    return resultado
+#llamadas a funciones
+if entrada == 1:
+    resultado = sumar(a, b)
+elif entrada == 2:
+    resulado = restar(a, b)
+elif entrada == 3:
+    resultado = multiplicar(a, b)
+elif entrada == 4:
+    resultado = dividir(a, b)
+else:
+    print("El numero ingresado no corresponde a una opcion valida: vuelve a intentarlo")
+print(resultado)
